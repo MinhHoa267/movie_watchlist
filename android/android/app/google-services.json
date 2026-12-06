@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "795068355896",
+    "project_id": "movie-watchlist-afd63",
+    "storage_bucket": "movie-watchlist-afd63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:795068355896:android:e9fb3fe5d9f52bd28fddcd",
+        "android_client_info": {
+          "package_name": "vn.edu.moviewatchlist.movie_watchlist"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "795068355896-3so8gbbn3er816a11garjtp4vbpt3ja2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmTbpX1lLQ0qZLfzO5WhbSsNlrn6te_vw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "795068355896-3so8gbbn3er816a11garjtp4vbpt3ja2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

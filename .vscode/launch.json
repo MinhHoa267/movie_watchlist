@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Movie Watchlist (debug)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["--dart-define=TMDB_API_KEY=74599221d4e5ecc8b634665bd708f0d9"]
+    },
+    {
+      "name": "Movie Watchlist (release)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "args": ["--dart-define=TMDB_API_KEY=74599221d4e5ecc8b634665bd708f0d9"]
+    }
+  ]
+}

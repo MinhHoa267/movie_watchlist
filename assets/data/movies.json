@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1001,
+    "title": "Hành Tinh Cuối Cùng",
+    "overview": "Năm 2187, phi hành đoàn cuối cùng của loài người đi tìm một hành tinh có thể sống được và phát hiện ra mình không đơn độc.",
+    "posterPath": "assets/posters/p1001.jpg",
+    "backdropPath": "assets/backdrops/b1001.jpg",
+    "releaseDate": "2026-10-15",
+    "voteAverage": 8.1,
+    "runtime": 128,
+    "genres": [
+      "Khoa học viễn tưởng",
+      "Phiêu lưu"
+    ],
+    "trailerKey": "assets/trailers/t1001.mp4",
+    "categories": [
+      "popular",
+      "now_playing"
+    ]
+  },
+  {
+    "id": 1002,
+    "title": "Bóng Đêm Sài Gòn",
+    "overview": "Một cựu cảnh sát lần theo đường dây buôn lậu xuyên đêm giữa những con hẻm và mái nhà của Sài Gòn.",
+    "posterPath": "assets/posters/p1002.jpg",
+    "backdropPath": "assets/backdrops/b1002.jpg",
+    "releaseDate": "2026-11-06",
+    "voteAverage": 7.8,
+    "runtime": 112,
+    "genres": [
+      "Hành động",
+      "Tội phạm"
+    ],
+    "trailerKey": "assets/trailers/t1002.mp4",
+    "categories": [
+      "popular",
+      "now_playing"
+    ]
+  },
+  {
+    "id": 1003,
+    "title": "Mùa Hoa Anh Đào Muộn",
+    "overview": "Hai người xa lạ gặp lại nhau sau mười năm dưới gốc anh đào cũ ở Đà Lạt, khi mọi thứ đã khác.",
+    "posterPath": "assets/posters/p1003.jpg",
+    "backdropPath": "assets/backdrops/b1003.jpg",
+    "releaseDate": "2026-04-22",
+    "voteAverage": 7.4,
+    "runtime": 105,
+    "genres": [
+      "Tình cảm",
+      "Chính kịch"
+    ],
+    "trailerKey": "assets/trailers/t1003.mp4",
+    "categories": [
+      "popular"
+    ]
+  },
+  {
+    "id": 1004,
+    "title": "Rừng Thẳm",
+    "overview": "Nhóm bạn trẻ lạc vào khu rừng nguyên sinh, nơi mỗi đêm có một người biến mất.",
+    "posterPath": "assets/posters/p1004.jpg",
+    "backdropPath": "assets/backdrops/b1004.jpg",
+    "releaseDate": "2026-10-30",
+    "voteAverage": 7.2,
+    "runtime": 98,
+    "genres": [
+      "Kinh dị",
+      "Giật gân"
+    ],
+    "trailerKey": "assets/trailers/t1004.mp4",
+    "categories": [
+      "popular",
+      "now_playing"
+    ]
+  },
+  {
+    "id": 1005,
+    "title": "Đại Dương Xanh",
+    "overview": "Cô bé Mây cùng chú cá voi nhỏ đi tìm nguồn của mọi dòng sông để cứu rạn san hô quê hương.",
+    "posterPath": "assets/posters/p1005.jpg",
+    "backdropPath": "assets/backdrops/b1005.jpg",
+    "releaseDate": "2026-06-19",
+    "voteAverage": 8.3,
+    "runtime": 95,
+    "genres": [
+      "Hoạt hình",
+      "Gia đình"
+    ],
+    "trailerKey": "assets/trailers/t1005.mp4",
+    "categories": [
+      "popular"
+    ]
+  },
+  {
+    "id": 1006,
+    "title": "Kỵ Sĩ Gió",
+    "overview": "Một chàng trai chăn cừu thừa hưởng thanh gươm cổ và phải thống nhất bảy bộ tộc trước mùa bão.",
+    "posterPath": "assets/posters/p1006.jpg",
+    "backdropPath": "assets/backdrops/b1006.jpg",
+    "releaseDate": "2026-12-25",
+    "voteAverage": 0,
+    "runtime": null,
+    "genres": [
+      "Giả tưởng",
+      "Hành động"
+    ],
+    "trailerKey": "assets/trailers/t1006.mp4",
+    "categories": [
+      "upcoming"
+    ]
+  },
+  {
+    "id": 1007,
+    "title": "Thành Phố Ngầm",
+    "overview": "Sau thảm họa, con người sống sâu dưới lòng đất. Một kỹ sư tìm ra lối thoát nhưng ai đó muốn nó mãi bị chôn vùi.",
+    "posterPath": "assets/posters/p1007.jpg",
+    "backdropPath": "assets/backdrops/b1007.jpg",
+    "releaseDate": "2027-01-15",
+    "voteAverage": 0,
+    "runtime": null,
+    "genres": [
+      "Khoa học viễn tưởng",
+      "Hành động"
+    ],
+    "trailerKey": "assets/trailers/t1007.mp4",
+    "categories": [
+      "upcoming"
+    ]
+  },
+  {
+    "id": 1008,
+    "title": "Vũ Điệu Mặt Trăng",
+    "overview": "Một nghệ sĩ violin và một vũ công gặp nhau trong lễ hội trăng rằm và cùng dựng nên vở diễn để đời.",
+    "posterPath": "assets/posters/p1008.jpg",
+    "backdropPath": "assets/backdrops/b1008.jpg",
+    "releaseDate": "2027-02-14",
+    "voteAverage": 0,
+    "runtime": null,
+    "genres": [
+      "Âm nhạc",
+      "Tình cảm"
+    ],
+    "trailerKey": "assets/trailers/t1008.mp4",
+    "categories": [
+      "upcoming"
+    ]
+  },
+  {
+    "id": 1009,
+    "title": "Hồ Sơ Mật 404",
+    "overview": "Nữ phóng viên điều tra một tập hồ sơ bị niêm phong và nhận ra tên mình có trong đó.",
+    "posterPath": "assets/posters/p1009.jpg",
+    "backdropPath": "assets/backdrops/b1009.jpg",
+    "releaseDate": "2026-12-18",
+    "voteAverage": 0,
+    "runtime": null,
+    "genres": [
+      "Giật gân",
+      "Bí ẩn"
+    ],
+    "trailerKey": "assets/trailers/t1009.mp4",
+    "categories": [
+      "upcoming"
+    ]
+  },
+  {
+    "id": 1010,
+    "title": "Cuộc Đua Sa Mạc",
+    "overview": "Đội đua cũ kỹ tham dự giải đua xuyên sa mạc khắc nghiệt nhất thế giới để giữ lại ngôi nhà của họ.",
+    "posterPath": "assets/posters/p1010.jpg",
+    "backdropPath": "assets/backdrops/b1010.jpg",
+    "releaseDate": "2026-11-20",
+    "voteAverage": 7.6,
+    "runtime": 118,
+    "genres": [
+      "Hành động",
+      "Phiêu lưu"
+    ],
+    "trailerKey": "assets/trailers/t1010.mp4",
+    "categories": [
+      "popular",
+      "now_playing"
+    ]
+  }
+]

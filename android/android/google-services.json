@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "795068355896",
+    "project_id": "movie-watchlist-afd63",
+    "storage_bucket": "movie-watchlist-afd63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:795068355896:android:e9fb3fe5d9f52bd28fddcd",
+        "android_client_info": {
+          "package_name": "vn.edu.moviewatchlist.movie_watchlist"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "795068355896-ld3fin962df3vnqi003crmqpmcou2b2g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "vn.edu.moviewatchlist.movie_watchlist",
+            "certificate_hash": "28972ebaa66eff09a0e253c8a2a5945ef923da59"
+          }
+        },
+        {
+          "client_id": "795068355896-3so8gbbn3er816a11garjtp4vbpt3ja2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmTbpX1lLQ0qZLfzO5WhbSsNlrn6te_vw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "795068355896-3so8gbbn3er816a11garjtp4vbpt3ja2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "795068355896-mjo2utp4e9jo4j1kssilv9ac7n1nju2o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "vn.edu.moviewatchlist.movieWatchlist"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+.dart_tool/
+build/
+.flutter-plugins*
+*.iml
+.idea/
+# BI MAT - khong bao gio commit
+android/key.properties
+*.jks
+*.keystore
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
